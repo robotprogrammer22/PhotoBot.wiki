@@ -15,6 +15,7 @@ These resources were used as guides to write code or as research when figuring o
 * https://www.hackster.io/tinkernut/raspberry-pi-twitch-o-matic-190a15
 * https://www.raspberrypi.org/forums/viewtopic.php?t=49530
 * https://www.raspberrypi.org/forums/viewtopic.php?t=212417
+* https://www.businessinsider.com/how-to-find-twitch-stream-key
 * https://www.twitch.tv/creatorcamp/en/setting-up-your-stream/broadcast-recommendations/
 * https://developer.android.com/training/game-controllers/controller-input
 * https://www.makeuseof.com/tag/how-to-connect-a-game-controller-to-android-for-console-like-gameplay-si/
